@@ -1,1 +1,1 @@
-Flow chart for the project:
+![flowchart](https://github.com/Hand-And-Paw/hand-and-paw/blob/master/planning/flowcartdiagram.jpg)Flow chart for the project:
