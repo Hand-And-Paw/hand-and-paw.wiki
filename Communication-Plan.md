@@ -2,6 +2,7 @@
 **Slack, Slack group channel**: <br>
 - everyday communication, coordination through messages<br>
 - group calls if no screen sharing/recording is required<br>
+- meeting sum ups<br>
 
 **Zoom**:<br>
 - communication, coordination, group calls
@@ -17,7 +18,7 @@
 | Zehra | after 14-00 | any time | any time | can come to Brussels, but prefer online |
 
 ### Daily stand up
-Mon, Tue, Wed, Thu, Fri at 20-00.
+Mon, Tue, Wed, Thu, Fri at 17-00 (can be shifted a bit earlier or later if requested in Slack)
 
 ### Big weekly meeting
 
