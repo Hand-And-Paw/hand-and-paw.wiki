@@ -44,25 +44,6 @@ paragraph:text <br>
  
   
 <details><summary> Tasks summary </summary>
-
-section "add-shelter"<br>
-**article component**<br>
-header "You know a shelter which is not in  our  list?"<br>
-**button** "Add Shelter" class = "btn add-shelter-btn" ->
- **open add shelter form handler**<br>
-
- **modal component**<br>
-  **article component**
-  header "Add new shelter"
-  text: null<br>
-  **shelter form component**<br>
-  **button** "Submit", class="btn add-shelter-btn" ->
-**add shelter handler** <br>
-
-  **submit success notification**
-  >??? what does it say???
- 
-
 section "shelter-search-menu"<br>
 **button** class ="btn remove-filters-btn" -> **remove filters handler**<br>
 **search shelters menu component**<br>
