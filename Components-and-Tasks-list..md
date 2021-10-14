@@ -1,4 +1,4 @@
-
+# Must Have
 ## Project Tasks
 
 **build an API**</br>
@@ -90,25 +90,6 @@ ___
 ___
 
 ## Search Shelter page
-
-**open add shelter form handler**
-```js```
-
-calls modal with add shelter form
-
-**shelter form component**</br>
-```js```
-filename: AddShelterForm.js</br>
-component name: AddShelterForm </br>
-
-className="add-shelter-form" </br>
-
-**add shelter handler**
-```js```
-pushes data into shelter DB,
-closes modal,
-calls success notification
-___
 
 **remove filters handler**
 ```js```</br>
@@ -324,3 +305,7 @@ ___
 ```js```<br>
 filename: ContactUsForm.js</br>
 component name: ContactUsForm</br>
+
+# Should Have
+# Might Have
+
