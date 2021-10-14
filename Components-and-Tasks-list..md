@@ -83,7 +83,7 @@ className="FaqList"</br>
 **FAQ component**
 ```css```
 
->**FAQ handler**
+**FAQ handler**
 ```js```
 on click toggle answer to the question, moves down other questions;
 ___
@@ -149,11 +149,10 @@ check mark by default: both</br>
 **sort animals handler**
 ```js```</br>
 
-??? what's by default???
-sorts array by given values
+by default: newest to oldest
 calls 'pet card' for each item
 ___
-
+!!!**to google how is it done**
 >**animals search result component**
 ```js```</br>
 filename: AnimalSearchResult.js</br>
@@ -172,11 +171,12 @@ component name: AnimalCard</br>
 
 className="animal-card"</br>
 
-> all the card leads to "animal profile page" ??
 
 **animal card component**
 ```css```</br>
- !changes cursor to pointer when hover over card
+!changes cursor to pointer when hover over card<br>
+all card is clickable - leads to pet page
+
 ___
 
 **add to favorites component**
@@ -188,10 +188,10 @@ className="add-to-favorites"</br>
 heart
 toggles favorite: true/false
 
->**add to favorites components**
+**add to favorites components**
 ```css```</br>
-!hover effect?
-what happens on cick?
+!hover effect
+maybe: transparent - inactive, solid - active
 
  **add to favorites handler**
  ```css```
@@ -257,21 +257,20 @@ className= "add-animal-menu"
 **add animal menu component**
 ```css```
 
->**add animal photo component**
+**add animal photo component**
 ```js```</br>
 filename: AddAnimalPhoto.js</br>
 component name: AddAnimalPhoto</br>
 className= "add-animal-photo"
 
->! adds photo, renders with inactive check mark
-
->**add animal photo component**
+**add animal photo component**
 ```css```
 
 **add animal photo handler**
 ```js```</br>
 filename: AddAnimalPhotoHandler.js</br>
 component name: AddAnimalPhotoHandler</br>
+
 
 **choose animal avatar handler**
 ```js```</br>
