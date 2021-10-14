@@ -183,9 +183,26 @@ section "contact-shelter" on the "Animal Profile Page"
  
 # Should-have
 
-#### 1. As **user** I want to be able to register a new shelter which is not in the list to help more animals/shelters/pet seekers. (https://www.dierenasiels.com/registreren/asiel)
-   -  form to register a shelter(take fields from link)
 
+#### 1. As **user** I want to be able to register a new shelter which is not in the list to help more animals/shelters/pet seekers. 
+**Given:**
+   -  form to register a shelter(take fields from link)
+  
+  <details>
+  <summary> Tasks summary </summary>
+
+section "add-shelter" on "Search Shelter Page"<br>
+
+**article component**<br>
+header "You know a shelter which is not in  our  list?"<br>
+**button** "Add Shelter" class = "btn add-shelter-btn" ->
+ **open add shelter form handler**<br>
+
+ **modal component**<br>
+  **article component**
+  header "Add new shelter"
+  text: null<br>
+</details>
 #### 2. As **user who wants a specific character** I want to see characters of animals to chose the one which fits me.
  - character filed in about animal card
  - search by character
