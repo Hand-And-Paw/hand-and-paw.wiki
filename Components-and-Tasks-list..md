@@ -307,5 +307,25 @@ filename: ContactUsForm.js</br>
 component name: ContactUsForm</br>
 
 # Should Have
+
+**open add shelter form handler**
+```js```
+
+calls modal with add shelter form
+
+**shelter form component**</br>
+```js```
+filename: AddShelterForm.js</br>
+component name: AddShelterForm </br>
+
+className="add-shelter-form" </br>
+
+**add shelter handler**
+```js```
+pushes data into shelter DB,
+closes modal,
+calls success notification
+___
+
 # Might Have
 
