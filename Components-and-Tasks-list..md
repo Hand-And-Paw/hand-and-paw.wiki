@@ -60,16 +60,16 @@ creates: \<article> with  \<h1>, \<p>
 
 **article component**
 ```css```
+
+**success notification component**
+```js```
+! disappears in 1-2 seconds
+
+**success notification component**
+```css```
+
 ___
 
->**submit success notification** ??
-```html```, ```css``
-modal
-blurs background??
-disappears in 2 seconds
-?? what does it say ??
-___
-___
 
 ## About Adoption page
 
