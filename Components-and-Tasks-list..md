@@ -1,8 +1,8 @@
 # Must Have
 ## Project Tasks
 
-**build an API**</br>
-**fetch API component**</br>
+**build an API** <br>
+**fetch API component**<br>
 
 ## Shared components
 
@@ -54,7 +54,6 @@ ___
 ```js```</br>
 filename: Article.js</br>
 component name: Article</br>
-
 className="article"</br>
 creates: \<article> with  \<h1>, \<p>
 
@@ -62,8 +61,12 @@ creates: \<article> with  \<h1>, \<p>
 ```css```
 
 **success notification component**
-```js```
+```js```<br>
+filename: SuccessNotification.js</br>
+component name: SuccessNotification</br>
+className="success-notification"</br>
 ! disappears in 1-2 seconds
+! innerText changes depending on context
 
 **success notification component**
 ```css```
