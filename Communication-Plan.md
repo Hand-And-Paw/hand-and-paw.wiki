@@ -1,8 +1,10 @@
 ### Tools<br>
 **Slack, Slack group channel**: <br>
 - everyday communication, coordination through messages<br>
-- group calls if no screen sharing/recording is required<br>
 - meeting sum ups<br>
+
+**Google Meet**
+- communication, coordination, group calls<br>
 
 **Zoom**:<br>
 - communication, coordination, group calls
