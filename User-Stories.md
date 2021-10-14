@@ -17,6 +17,11 @@
 
 8. As a **person who has an animal for adoption and want to adopt an animal** I want to be able to add animals to favorites and put pets for adoption.
 
+9. As a **stackholder** I want to make people more sensitive to motivate people to adopt animals or help them and put them for adoption.
+**Given:**
+- article "Why adoption is important?"
+- article "When lonely pet needs your help?"
+
 # Should-have
 
 1. As **user** I want to be able to register a new shelter which is not in the list to help more animals/shelters/pet seekers. 
