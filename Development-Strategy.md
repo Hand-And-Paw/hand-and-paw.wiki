@@ -3,9 +3,8 @@
 #### 1. As a **user who wants to adopt an animal** I want to see general information how can I adopt a pet to understand if I can adopt an animal.
 
 **Given:**
-- info section about adoption process, requirements for pet owner and etc.
-- list of useful local sources
-
+- general conditions about adoption
+- FAQ
 
 <details>
 <summary>Tasks summary </summary><br>
