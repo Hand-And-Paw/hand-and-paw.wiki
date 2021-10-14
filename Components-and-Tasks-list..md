@@ -11,6 +11,7 @@
 filename: Navbar.js </br>
 component name: Navbar </br>
 className="main-navbar"</br>
+! logged out/ logged in version
 
 **Navbar component**
 ```css```
