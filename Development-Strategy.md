@@ -9,11 +9,6 @@
 <details>
 <summary>Tasks summary </summary><br>
 
-section "adoption-is-important" <br>
-**article component:** <br>
-header: "Why adoption is important?<br>
-paragraph: text
-
 
 section "faq"</br>
 **article component**<br>
@@ -184,6 +179,15 @@ section "contact-shelter" on the "Animal Profile Page"
 **Given:**
 - article "Why adoption is important?"
 - article "When lonely pet needs your help?"
+
+<details><summary> Tasks summary </summary>
+
+section "why-adoption-is-important"
+
+**article component**
+
+section "lonely-pet-needs-help"
+**article component**
  
 # Should-have
 
