@@ -16,7 +16,7 @@ Some possible tools that could be usefull during this project
 * Biteable
 
 # API testing
-* Postman
+* [Postman](https://www.postman.com/)
 
 # Cloud Servers
 * Heroku
