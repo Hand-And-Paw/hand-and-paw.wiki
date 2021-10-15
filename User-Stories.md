@@ -18,9 +18,6 @@
 8. As a **person who has an animal for adoption and want to adopt an animal** I want to be able to add animals to favorites and put pets for adoption.
 
 9. As a **stackholder** I want to make people more sensitive to motivate people to adopt animals or help them and put them for adoption.
-**Given:**
-- article "Why adoption is important?"
-- article "When lonely pet needs your help?"
 
 # Should-have
 
@@ -29,7 +26,6 @@
 2. As **user who wants a specific character** I want to see characters of animals to chose the one which fits me.
 
 3. As **user who wants to adopt** I want to chose a city to search for an animal there.
-- search by location
   
 4. As **user with some mobility limitations** I want to post/notify that I want a pet in specific area so it is easy for me to pick it up.
 
