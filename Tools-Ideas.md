@@ -15,6 +15,9 @@ Some possible tools that could be usefull during this project
 * Animaker
 * Biteable
 
+# API testing
+* Postman
+
 # Cloud Servers
 * Heroku
 
