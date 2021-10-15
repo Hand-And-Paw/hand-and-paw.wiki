@@ -179,6 +179,11 @@ section "contact-shelter" on the "Animal Profile Page"
 <details><summary> Tasks summary</summary>
 ??
 </details>
+
+9. As a **stackholder** I want to make people more sensitive to motivate people to adopt animals or help them and put them for adoption.
+**Given:**
+- article "Why adoption is important?"
+- article "When lonely pet needs your help?"
  
 # Should-have
 
