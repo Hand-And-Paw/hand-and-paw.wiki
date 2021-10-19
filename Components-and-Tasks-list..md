@@ -308,6 +308,13 @@ ___
 ```js```<br>
 filename: ContactUsForm.js</br>
 component name: ContactUsForm</br>
+
+## Other
+**contact us form component**
+form to contact us 
+**contact us handler**
+send email to contact.handandpaw@gmail.com
+
 ___
 ___
 
@@ -331,10 +338,6 @@ pushes data into shelter DB,
 closes modal,
 calls success notification
 
-## Other
-**contact us form component**
-form to contact us - send email to contact.handandpaw@gmail.com
-**contact is handler**
 ___
 
 # Might Have
