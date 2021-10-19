@@ -50,6 +50,10 @@ ___
 filename: Button.js </br>
 component name: Button </br>
 className="btn" </br>
+
+**find animal handler**
+```js```
+opens animal search page
 ___
 **article component**
 ```js```</br>
