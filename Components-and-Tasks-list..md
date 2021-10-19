@@ -76,6 +76,16 @@ ___
 
 
 ## About Adoption page
+**story card component**
+```js```</br>
+filename: StoryCard.js</br>
+component name: StoryCard</br>
+
+className="story-card"</br>
+
+**more stories handler**
+```js```
+opens page with happy stories
 
 **FAQ component**
 ```js```</br>
@@ -299,6 +309,7 @@ ___
 
 ## User Edit Profile page
 
+> # Happy stories page
 ___
 ___
 
