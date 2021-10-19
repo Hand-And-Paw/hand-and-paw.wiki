@@ -178,17 +178,21 @@ section "contact-shelter" on the "Animal Profile Page"
 
 9. As a **stackholder** I want to make people more sensitive to motivate people to adopt animals or help them and put them for adoption.
 **Given:**
-- article "Why adoption is important?"
-- article "When lonely pet needs your help?"
+- article "Why adoption is important?" on Homepage
+- article "When lonely pet needs your help?" om Homepage
+- section "Our happy stories" on About Adoption page
 
 <details><summary> Tasks summary </summary>
-
+**homepage**
 section "why-adoption-is-important"
-
 **article component**
 
 section "lonely-pet-needs-help"
 **article component**
+**about adoption page**
+sections "happy-stories**
+**story card component**
+
 </details>
 
 #### 2. As **user who wants a specific character** I want to see characters of animals to chose the one which fits me.
