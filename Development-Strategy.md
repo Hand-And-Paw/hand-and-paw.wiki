@@ -1,4 +1,4 @@
-# Must-have
+## Must-have
 
 #### 1. As a **user who wants to adopt an animal** I want to see general information how can I adopt a pet to understand if I can adopt an animal.
 
@@ -188,9 +188,10 @@ section "why-adoption-is-important"
 
 section "lonely-pet-needs-help"
 **article component**
- 
-# Should-have
+</details>
+___ <br>
 
+## Should-have <br>
 
 #### 1. As **user** I want to be able to register a new shelter which is not in the list to help more animals/shelters/pet seekers. 
 **Given:**
@@ -249,8 +250,8 @@ header "You know a shelter which is not in  our  list?"<br>
 **contact us form component**
 **button** -> **contact us handler**
 </details>
-
-# Might-have
+___<br>
+## Might-have <br>
 #### 1. As **user who can help** I want to be able to donate to app/shelters/animals.
    - donation button -> form; info how you can help; in menu, in footer
    
