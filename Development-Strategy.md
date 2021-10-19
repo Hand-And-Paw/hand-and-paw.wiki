@@ -211,12 +211,19 @@ header "You know a shelter which is not in  our  list?"<br>
   header "Add new shelter"
   text: null<br>
 </details>
+
 #### 2. As **user who wants a specific character** I want to see characters of animals to chose the one which fits me.
- - character filed in about animal card
- - search by character
-   
-#### 4. As **user who wants to adopt** I want to chose a city to search for an animal there.
++#### As **user who wants to adopt** I want to chose a city to search for an animal there.
 - search by location
+
+**Given:**
+ - character field in about animal card
+ - search by character, age, breed, gender, province
+
+<summary><details> Tasks summary<summary>
+**animal search menu component** on Find Animal page
+</details>   
+
   
 #### 1. As **user with some limitations** I want to post/notify that I want a pet in specific area so it is easy for me to pick it up.
  - registration for pet seeker with option to post 
@@ -236,8 +243,12 @@ header "You know a shelter which is not in  our  list?"<br>
 #### 2. As **user** I want to be able to contact the app owners to improve it.
 + 
 #### As **user** I want to be able to live feedback/comments to improve app/experience.
-  - contact form: email, text(footer)
-  
+**Given:**
+    - contact form: email, text(footer)
+<summary><details> Tasks summary </summary>
+**contact us form component**
+**button** -> **contact us handler**
+</details>
 
 # Might-have
 #### 1. As **user who can help** I want to be able to donate to app/shelters/animals.
