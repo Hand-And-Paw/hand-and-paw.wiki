@@ -93,7 +93,7 @@ on click toggle answer to the question, moves down other questions;
 ___
 ___
 
-## Search Shelter page
+## Find Shelter page
 
 **remove filters handler**
 ```js```</br>
@@ -103,10 +103,10 @@ ___
 
 **search shelters menu component**
 ```js```</br>
-filename: SearchSheltersMenu.js</br>
-component name: SearchSheltersMenu</br>
+filename: ShelterSearchMenu.js</br>
+component name: ShelterSearchMenu</br>
 
-className="search-shelters-menu"</br>
+className="shelter-search-menu"</br>
 
  fields:
  shelters- field to type
@@ -134,7 +134,7 @@ render location as Province + City</br>
 ___
 ___
 
-## Search Animal page
+## Find Animal page
 
 **fetch API component**
 ```js```</br>
@@ -308,9 +308,11 @@ ___
 ```js```<br>
 filename: ContactUsForm.js</br>
 component name: ContactUsForm</br>
+___
+___
 
 # Should Have
-
+## Find Shelter Page
 **open add shelter form handler**
 ```js```
 
@@ -328,6 +330,11 @@ className="add-shelter-form" </br>
 pushes data into shelter DB,
 closes modal,
 calls success notification
+
+## Other
+**contact us form component**
+form to contact us - send email to contact.handandpaw@gmail.com
+**contact is handler**
 ___
 
 # Might Have
