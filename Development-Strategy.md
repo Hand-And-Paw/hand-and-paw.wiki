@@ -143,6 +143,7 @@ section "animal-photos"
 <details><summary> Tasks summary </summary>
 footer:
 **contact us form component**
+**button** -> **contact us handler**
   </details>
 
 #### 6. As a **user who found an animal I like** I want to contact shelter to adopt it, ask questions.
@@ -189,6 +190,19 @@ section "why-adoption-is-important"
 section "lonely-pet-needs-help"
 **article component**
 </details>
+
+#### 2. As **user who wants a specific character** I want to see characters of animals to chose the one which fits me.
++#### As **user who wants to adopt** I want to chose a city to search for an animal there.
+- search by location
+
+**Given:**
+ - character field in about animal card
+ - search by character, age, breed, gender, province
+
+<summary><details> Tasks summary<summary>
+**animal search menu component** on Find Animal page
+</details>   
+
 ___ <br>
 
 ## Should-have <br>
@@ -213,17 +227,6 @@ header "You know a shelter which is not in  our  list?"<br>
   text: null<br>
 </details>
 
-#### 2. As **user who wants a specific character** I want to see characters of animals to chose the one which fits me.
-+#### As **user who wants to adopt** I want to chose a city to search for an animal there.
-- search by location
-
-**Given:**
- - character field in about animal card
- - search by character, age, breed, gender, province
-
-<summary><details> Tasks summary<summary>
-**animal search menu component** on Find Animal page
-</details>   
 
   
 #### 1. As **user with some limitations** I want to post/notify that I want a pet in specific area so it is easy for me to pick it up.
@@ -259,9 +262,6 @@ ___<br>
 +
 #### As a **user who want a pet but is not sure** I want to understand better which animals I can adopt.
   - questionary about the person and sum up with suggestions
-
-#### 5. As a **shelter** I want people to see happy stories about adopted animals so they adopt.
-   -forum/ section with success stories
 
 #### 6. As a **user** I wan to be able to add animal to favorites.
   
