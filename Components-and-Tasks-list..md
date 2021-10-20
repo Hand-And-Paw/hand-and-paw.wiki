@@ -51,7 +51,7 @@ filename: Button.js </br>
 component name: Button </br>
 className="btn" </br>
 
-**find animal handler**
+**go to find animal page handler**
 ```js```
 opens animal search page
 ___
@@ -130,6 +130,7 @@ ___
 
 **sort shelters handler**
 ```js```</br>
+
 by default:
 sorts shelters in alphabetical order
 set animals to "all animals"
@@ -164,13 +165,14 @@ className="animal-search-menu"</br>
 by default: all,
 check mark by default: both</br>
 
-**sort animals handler**
+**sort animals search results handler**
 ```js```</br>
 
 by default: newest to oldest
 calls 'pet card' for each item
 ___
 !!!**to google how is it done**
+maybe [pagination js](https://pagination.js.org/)
 >**animals search result component**
 ```js```</br>
 filename: AnimalSearchResult.js</br>
